@@ -1,0 +1,37 @@
+body {
+  background-color: gray;
+}
+.formTwo{
+    border: solid 4px #004D40;
+    background-color: #A3C9A8;
+    width: 400px;
+    height: 95vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    justify-self: center;
+    border-radius: 180px;
+    box-shadow: 0px 0px 30px #004D40;
+}
+input{
+    background-color: #A3C9A8;
+    border: solid 2px #004D40;
+    border-radius: 80px;
+    box-shadow: 0px 5px 30px #004D40;
+    width: 180px;
+    height: 20px;
+}
+.submit{
+    font-weight: bold;
+    color: #004D40;
+    width: 130px;
+    height: 30px;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    color: #004D40;
+    font-weight: bold;
+    justify-content: space-between;
+}
