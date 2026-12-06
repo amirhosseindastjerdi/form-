@@ -2,6 +2,7 @@ body {
   background-color: gray;
 }
 .formTwo {
+  margin-top: 40px;
   border: solid 4px #a5f3fc;
   background-color: #20262b;
   width: 400px;
@@ -20,6 +21,7 @@ input {
   box-shadow: 0px 20px 50px #20262b;
   width: 180px;
   height: 30px;
+  color: #a5f3fc;
 }
 .submit {
   font-weight: bold;
@@ -36,14 +38,15 @@ input {
 }
 .styl {
   background-color: #20262b;
-  width: 500px;
-  padding: 10px 30px; 
+  width: 600px;
+  padding: 10px 30px;
   border: solid 2px #a5f3fc;
   box-shadow: 0px 0px 300px #20262b;
   border-radius: 20px;
   display: flex;
   align-items: center;
   color: #a5f3fc;
+  box-shadow: 0px 0px 30px #a5f3fc;
   gap: 50px;
 }
 section {
@@ -51,14 +54,24 @@ section {
   justify-content: center;
   gap: 100px;
 }
-.cards{
+.cards {
   margin-top: 50px;
   align-items: center;
   display: flex;
   flex-direction: column;
   gap: 50px;
 }
-.style{
+.style {
   display: flex;
   gap: 5px;
+}
+.form {
+  display: flex;
+  justify-content: center;
+}
+#searchBox {
+  color: #a5f3fc;
+  width: 200px;
+  height: 30px;
+  box-shadow: 0px 0px 30px #a5f3fc;
 }
